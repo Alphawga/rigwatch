@@ -1,0 +1,7 @@
+{
+  "name": "RigWatch",
+  "description": "A high-performance maintenance tracking application designed for Nigerian Oil and Gas operations, featuring real-time asset monitoring and AI-powered predictive insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
